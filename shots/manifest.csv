@@ -1,0 +1,51 @@
+time,source,saved_as,description
+16:08:22,Снимок экрана 2026-12-19 160822.png,query_1.png,Запрос 1 в pgAdmin
+16:09:23,Снимок экрана 2026-12-19 160923.png,query_2.png,Запрос 2 в pgAdmin
+16:09:31,Снимок экрана 2026-12-19 160931.png,query_2_code.png,"Запрос 2, текст SQL"
+16:09:52,Снимок экрана 2026-12-19 160952.png,query_1_table.png,"Запрос 1, таблица"
+16:10:28,Снимок экрана 2026-12-19 161028.png,query_3.png,Запрос 3 в pgAdmin
+16:10:49,Снимок экрана 2026-12-19 161049.png,query_4.png,Запрос 4 в pgAdmin
+16:11:08,Снимок экрана 2026-12-19 161108.png,query_5.png,Запрос 5 в pgAdmin
+16:39:40,Снимок экрана 2026-12-19 163940.png,pytest.png,Прогон pytest
+16:39:52,Снимок экрана 2026-12-19 163952.png,pytest_scroll_163952.png,"Прогон pytest, прокрутка"
+16:40:10,Снимок экрана 2026-12-19 164009.png,pytest_scroll_164010.png,"Прогон pytest, прокрутка"
+16:40:25,Снимок экрана 2026-12-19 164024.png,pytest_scroll_164025.png,"Прогон pytest, прокрутка"
+16:40:37,Снимок экрана 2026-12-19 164037.png,pytest_scroll_164037.png,"Прогон pytest, прокрутка"
+16:40:47,Снимок экрана 2026-12-19 164047.png,pytest_scroll_164047.png,"Прогон pytest, прокрутка"
+16:42:03,Снимок экрана 2026-12-19 164203.png,pytest_scroll_164203.png,"Прогон pytest, прокрутка"
+16:44:32,Снимок экрана 2026-12-19 164432.png,coverage_index.png,Сводка покрытия 87%
+16:44:49,Снимок экрана 2026-12-19 164448.png,coverage_files.png,Список файлов
+16:44:57,Снимок экрана 2026-12-19 164457.png,coverage_functions.png,Список функций
+16:45:06,Снимок экрана 2026-12-19 164505.png,coverage_index.png,Сводка покрытия 87%
+16:45:22,Снимок экрана 2026-12-19 164522.png,coverage_init.png,app/__init__.py
+16:45:41,Снимок экрана 2026-12-19 164541.png,coverage_deps.png,app/deps.py
+16:45:51,Снимок экрана 2026-12-19 164550.png,coverage_deps_code.png,"app/deps.py, непокрытые строки"
+16:46:31,Снимок экрана 2026-12-19 164631.png,coverage_config.png,app/config.py
+16:46:38,Снимок экрана 2026-12-19 164638.png,coverage_config_code.png,"app/config.py, непокрытые строки"
+16:47:02,Снимок экрана 2026-12-19 164702.png,coverage_main.png,app/main.py
+16:47:10,Снимок экрана 2026-12-19 164710.png,coverage_main_code.png,"app/main.py, непокрытые строки"
+16:47:20,Снимок экрана 2026-12-19 164719.png,coverage_main_code2.png,"app/main.py, непокрытые строки"
+16:47:28,Снимок экрана 2026-12-19 164728.png,coverage_notifications.png,app/notifications.py
+16:47:37,Снимок экрана 2026-12-19 164737.png,coverage_notifications_code.png,"app/notifications.py, непокрытые строки"
+16:47:52,Снимок экрана 2026-12-19 164752.png,coverage_notifications_code2.png,"app/notifications.py, непокрытые строки"
+16:48:25,Снимок экрана 2026-12-19 164824.png,coverage_schemas.png,app/schemas.py
+16:48:32,Снимок экрана 2026-12-19 164831.png,coverage_schemas_code.png,"app/schemas.py, строки"
+16:48:41,Снимок экрана 2026-12-19 164841.png,coverage_schemas_code2.png,"app/schemas.py, строки"
+16:48:58,Снимок экрана 2026-12-19 164858.png,coverage_schemas_code3.png,"app/schemas.py, строки"
+16:49:12,Снимок экрана 2026-12-19 164912.png,coverage_security.png,app/security.py
+16:49:16,Снимок экрана 2026-12-19 164916.png,coverage_security_code.png,"app/security.py, строки"
+16:49:25,Снимок экрана 2026-12-19 164925.png,coverage_security_code2.png,"app/security.py, строки"
+16:50:22,Снимок экрана 2026-12-19 165021.png,coverage_security_code3.png,"app/security.py, строки"
+16:50:37,Снимок экрана 2026-12-19 165036.png,coverage_security_code4.png,"app/security.py, строки"
+16:50:45,Снимок экрана 2026-12-19 165045.png,coverage_routers_init.png,app/routers/__init__.py
+16:50:58,Снимок экрана 2026-12-19 165058.png,coverage_appointments.png,app/routers/appointments.py
+16:51:10,Снимок экрана 2026-12-19 165110.png,coverage_appointments_code.png,"app/routers/appointments.py, строки"
+16:51:19,Снимок экрана 2026-12-19 165119.png,coverage_appointments_code2.png,"app/routers/appointments.py, строки"
+16:51:33,Снимок экрана 2026-12-19 165132.png,coverage_appointments_code3.png,"app/routers/appointments.py, строки"
+16:51:44,Снимок экрана 2026-12-19 165144.png,coverage_appointments_code4.png,"app/routers/appointments.py, строки"
+16:51:54,Снимок экрана 2026-12-19 165153.png,coverage_appointments_code5.png,"app/routers/appointments.py, строки"
+16:52:02,Снимок экрана 2026-12-19 165202.png,coverage_appointments_code6.png,"app/routers/appointments.py, строки"
+16:52:12,Снимок экрана 2026-12-19 165212.png,coverage_appointments_code7.png,"app/routers/appointments.py, строки"
+16:52:19,Снимок экрана 2026-12-19 165219.png,coverage_appointments_code8.png,"app/routers/appointments.py, строки"
+16:54:31,Снимок экрана 2026-12-19 165431.png,coverage_auth.png,app/routers/auth.py
+16:54:44,Снимок экрана 2026-12-19 165444.png,checks.png,Вывод sql/checks.sql

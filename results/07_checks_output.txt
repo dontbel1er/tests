@@ -1,0 +1,59 @@
+BEGIN
+=== 1. Номер заявки должен быть уникальным ===
+DO
+=== 2. Статус заявки ограничен справочником ===
+DO
+=== 3. Занятый слот нельзя занять повторно ===
+DO
+=== 4. Отменённая заявка слот не занимает ===
+DO
+=== 5. Телефон пациента проверяется форматом ===
+DO
+=== 6. E-mail пациента проверяется форматом ===
+DO
+=== 7. Телефон пациента уникален ===
+DO
+=== 8. E-mail пациента уникален ===
+DO
+=== 9. Несуществующая услуга отклоняется внешним ключом ===
+DO
+=== 10. Несуществующий пациент отклоняется внешним ключом ===
+DO
+=== 11. Приём вне рабочего диапазона 09:00-18:00 отклоняется ===
+DO
+=== 12. Приём не в целый час отклоняется ===
+DO
+=== 13. Отрицательная цена услуги отклоняется ===
+DO
+=== 14. Название категории услуги уникально ===
+DO
+=== 15. Услуга удаляется только если на неё нет заявок ===
+DO
+=== 16. Услуга без заявок удаляется ===
+DO
+=== 17. Пациент удаляется только если на него нет заявок ===
+DO
+=== 18. Итоговая сводка по данным ===
+ categories | services | patients | users | appointments | pending | confirmed | cancelled | current_month 
+------------+----------+----------+-------+--------------+---------+-----------+-----------+---------------
+          3 |       14 |        6 |     2 |           13 |       4 |         7 |         2 |             8
+(1 ������)
+
+ROLLBACK
+psql:C:/Users/Gditneverends/Desktop/hw/sql/checks.sql:28: ЗАМЕЧАНИЕ:  OK: дубль номера отклонён
+psql:C:/Users/Gditneverends/Desktop/hw/sql/checks.sql:44: ЗАМЕЧАНИЕ:  OK: неизвестный статус отклонён
+psql:C:/Users/Gditneverends/Desktop/hw/sql/checks.sql:60: ЗАМЕЧАНИЕ:  OK: занятый слот отклонён
+psql:C:/Users/Gditneverends/Desktop/hw/sql/checks.sql:76: ЗАМЕЧАНИЕ:  OK: заявка со статусом cancelled создана, слот свободен
+psql:C:/Users/Gditneverends/Desktop/hw/sql/checks.sql:86: ЗАМЕЧАНИЕ:  OK: неверный телефон отклонён
+psql:C:/Users/Gditneverends/Desktop/hw/sql/checks.sql:96: ЗАМЕЧАНИЕ:  OK: неверный e-mail отклонён
+psql:C:/Users/Gditneverends/Desktop/hw/sql/checks.sql:106: ЗАМЕЧАНИЕ:  OK: дубль телефона отклонён
+psql:C:/Users/Gditneverends/Desktop/hw/sql/checks.sql:116: ЗАМЕЧАНИЕ:  OK: дубль e-mail отклонён
+psql:C:/Users/Gditneverends/Desktop/hw/sql/checks.sql:132: ЗАМЕЧАНИЕ:  OK: несуществующая услуга отклонена
+psql:C:/Users/Gditneverends/Desktop/hw/sql/checks.sql:148: ЗАМЕЧАНИЕ:  OK: несуществующий пациент отклонён
+psql:C:/Users/Gditneverends/Desktop/hw/sql/checks.sql:164: ЗАМЕЧАНИЕ:  OK: приём после 18:00 отклонён
+psql:C:/Users/Gditneverends/Desktop/hw/sql/checks.sql:180: ЗАМЕЧАНИЕ:  OK: неполный час отклонён
+psql:C:/Users/Gditneverends/Desktop/hw/sql/checks.sql:190: ЗАМЕЧАНИЕ:  OK: отрицательная цена отклонена
+psql:C:/Users/Gditneverends/Desktop/hw/sql/checks.sql:200: ЗАМЕЧАНИЕ:  OK: дубль категории отклонён
+psql:C:/Users/Gditneverends/Desktop/hw/sql/checks.sql:211: ЗАМЕЧАНИЕ:  OK: удаление услуги с заявками отклонено
+psql:C:/Users/Gditneverends/Desktop/hw/sql/checks.sql:220: ЗАМЕЧАНИЕ:  OK: услуга без заявок удалена
+psql:C:/Users/Gditneverends/Desktop/hw/sql/checks.sql:229: ЗАМЕЧАНИЕ:  OK: удаление пациента с заявками отклонено

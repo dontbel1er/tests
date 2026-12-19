@@ -1,0 +1,17 @@
+# Зависимости для автотестов.
+#
+# Версии FastAPI, httpx, psycopg и pydantic совпадают с файлом
+# backend/requirements.txt проекта dr-fomin-fullstack-master: тесты
+# проверяют бэкенд в том окружении, в каком он работает.
+#
+# Установка:
+#   pip install -r requirements-dev.txt
+
+-r ../drfomin-fullstack-master/backend/requirements.txt
+
+pytest>=8.0
+pytest-cov>=5.0
+pytest-mock>=3.12
+psycopg[binary]==3.3.10
+python-dotenv>=1.0
+PyYAML>=6.0
